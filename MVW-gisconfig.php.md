@@ -1,0 +1,1 @@
+# MVW gisconfig.php

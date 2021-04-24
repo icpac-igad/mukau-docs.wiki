@@ -1,0 +1,1 @@
+# MVW mapConfig.js

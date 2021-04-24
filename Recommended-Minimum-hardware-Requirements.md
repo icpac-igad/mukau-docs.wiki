@@ -1,0 +1,1 @@
+# Recommended Minimum hardware Requirements
