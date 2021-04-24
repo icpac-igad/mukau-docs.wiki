@@ -1,3 +1,5 @@
+This section describes the installation steps for the Mukau CMS component as a standalone. It also describes the steps inorder to push any changes made to the Mukau CMS. 
+
 This contains mapviewer, side-by-side maps and other embedable map components utilized within the [Mukau Wagtail CMS](https://github.com/icpac-igad/mukau-wagtail-cms) built with ReactJS
 
 # Requirements
