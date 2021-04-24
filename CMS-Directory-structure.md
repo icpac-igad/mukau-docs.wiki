@@ -52,8 +52,8 @@ The directory structure below illustrates applications(pages), media files and b
     └── templates
 ```
 
-## The "home" apps
-Location: /mysite/home/
+## The "home" app
+Location: ./home/
 
 This app is here to create the homepage providing a HomePage model with migrations to create one containing snippets and blocks therein.
 
