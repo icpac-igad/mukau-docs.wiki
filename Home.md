@@ -16,16 +16,15 @@ This wiki pages are a collaborative guide to MUKAU installation, use and mantain
     - [[CMS Database connection]]
 - [[MapViewer MVW]]
     - [[MVW Directory structure]]
-    - [[MVW PostgreSQL tables]]
     - [[MVW Content presentation]]
+- [[Mukau Mapserver Documentation]]
+    - [[MVW PostgreSQL tables]]
     - [[MVW gisconfig.php]]
     - [[MVW MapServer mapfiles]]
     - [[MVW mapConfig.js]]
-    - [[MVW Other configuration files]]
     - [[MVW IDENTIFY_QUERIES table]]
     - [[MVW How to add a new file-based layer]]
     - [[MVW How to add a new PostGIS layer]] 
-- [[Mukau Mapserver Documentation]] 
 
 ---
 
