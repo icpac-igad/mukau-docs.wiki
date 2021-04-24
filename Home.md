@@ -1,8 +1,8 @@
 # Welcome to the mukau-docs wiki!
 
-## Wiki Pages
+This wiki pages are a collaborative guide to MUKAU installation, use and mantainance.
 
-# Sections
+## Wiki Pages
 
 - [[Introduction]]
 - [[Mukau Installation Instructions Overview]]
