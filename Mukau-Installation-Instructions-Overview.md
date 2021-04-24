@@ -1,6 +1,6 @@
 # Mukau Installation Instructions Overview
 
-This section describes the steps required to install Mukau in a single instance. Mukau is installed with Docker and vasrious images, containers and volumes are created. 
+This section describes the steps required to install Mukau  components in a single run. Mukau is installed with Docker and vasrious images, containers and volumes are created. Various Mukau components can be installed as standalone applications and updated and built seperately. 
 
 [Mukau]() github repository represents the entrypoint to all Mukau components and set’s up dockerized containers that run them e.g CMS, CMS PostgreSQL database, nginx and redis. 
 
