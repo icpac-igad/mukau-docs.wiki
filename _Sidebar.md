@@ -2,9 +2,13 @@
 
 [[Home]]
 
+- Introduction
 - [[Mukau Installation Instructions Overview]]
     - [[CMS Installation]]
     - [[MVW Installation]]
+    - [[Mapserver Installation]]
+    - [[Mukau Entrypoint Installation]]
+    
 - [[Mukau Geo CMS Prototype]]
 - [[Content Management System Documentation CMS]]
     - [[CMS Directory structure]]
@@ -20,7 +24,8 @@
     - [[MVW Other configuration files]]
     - [[MVW IDENTIFY_QUERIES table]]
     - [[MVW How to add a new file-based layer]]
-    - [[MVW How to add a new PostGIS layer]]  
+    - [[MVW How to add a new PostGIS layer]] 
+- [[Mukau Mapserver Documentation]] 
 
 - [[Contributing to Mukau]]
 - [[Recommended Minimum hardware Requirements]]
