@@ -12,7 +12,7 @@ The (JRC) currently operates two Drought Observatories (DO): European Drought Ob
 
 The diagram below illustrates the overall architecture of MUKAU system
 
-![Mukau System Architecture](/images/mukau_architecture.png "Mukau System Architecture")
+![Mukau System Architecture](images/mukau_architecture.png "Mukau System Architecture")
 
 On a high level, the system is made up of the following components:
 
