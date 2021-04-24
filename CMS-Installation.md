@@ -4,6 +4,12 @@ It uses a Wagtail based content management system to manage all the content for 
 
 This section describes the installation steps for the Mukau CMS component as a standalone. It also describes the steps inorder to push any changes made to the Mukau entrypoint. 
 
+# Required Software
+
+In order to install Mukau, the following softwares need to be installed first:
+
+Mukau requires docker in order to function. Follow these instructions to [install docker on Windows](https://docs.docker.com/docker-for-windows/install/), and these instructions to [install docker on Mac OS](https://docs.docker.com/docker-for-mac/install/). If you are running Linux, follow the [instructions on this page](https://docs.docker.com/engine/install/) that are appropriate for the Linux distribution you are using.
+
 ## Table of Contents
 
 - [Installation](#installation)

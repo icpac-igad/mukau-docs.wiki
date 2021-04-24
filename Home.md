@@ -8,9 +8,7 @@ This wiki pages are a collaborative guide to MUKAU installation, use and mantain
 - [[Mukau Installation Instructions Overview]]
     - [[CMS Installation]]
     - [[MVW Installation]]
-    - [[Mapserver Installation]]
-    - [[Mukau Entrypoint Installation]]
-    
+    - [[Mapserver Installation]]    
 - [[Mukau Geo CMS Prototype]]
 - [[Content Management System Documentation CMS]]
     - [[CMS Directory structure]]

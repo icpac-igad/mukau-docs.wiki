@@ -6,9 +6,7 @@ This section describes the steps required to install Mukau  components in a sing
 
 In order to install Mukau, the following softwares need to be installed first:
 
-1. Docker
-
-2. Docker-compose
+Mukau requires docker in order to function. Follow these instructions to [install docker on Windows](https://docs.docker.com/docker-for-windows/install/), and these instructions to [install docker on Mac OS](https://docs.docker.com/docker-for-mac/install/). If you are running Linux, follow the [instructions on this page](https://docs.docker.com/engine/install/) that are appropriate for the Linux distribution you are using.
 
 ## Table of Contents
 

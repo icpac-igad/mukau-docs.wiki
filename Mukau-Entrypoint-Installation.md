@@ -1,1 +1,0 @@
-# Mapserver Installation
