@@ -5,6 +5,7 @@ This wiki pages are a collaborative guide to MUKAU installation, use and mantain
 ## Wiki Pages
 
 - [[Introduction]]
+- [[Mukau Docker Containerization Structure]]
 - [[Mukau Installation Instructions Overview]]
     - [[CMS Installation]]
     - [[MVW Installation]]
