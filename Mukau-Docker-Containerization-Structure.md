@@ -4,6 +4,8 @@ To be able to manage and isolate different applications installed on its servers
 
 Docker is a software platform that uses OS-level virtualization to enable the set up and delivery of applications using containers. Containers allow to package all the parts of an application and deploy it as one entity. This enables the isolation of the containers from one another and pro- vides a consistent environment that makes the development lifecycle of applications easy and seamless.
 
+---
+
 ## Containers
 
 There are currently 6 containers namely:
@@ -20,6 +22,8 @@ Below is a diagram that best illustrates this architecture.
 
 
 The containers are able to connect and communicate with each other using a docker bridge network.
+
+---
 
 ## Volumes
 In docker, by default all files created inside a container are stored in a writable layer inside the container. This means that the data does not persist when the container no longer exists and it can be difficult to get the data out of the container if another process needs the data. Docker provides Volumes and Bind Mounts to store files in the host machine so that the files are per- sistent even after the container stops.
@@ -144,8 +148,9 @@ volumes:
   redisdata:
   mukau_msdb_data:
 ```
+---
 
-## Benefits of Using Docker
+## Docker Features
 Currently Docker compose is used as the local docker development tool for defining and running the Mukau system containers. With Docker compose, a YAML file is used to configure the application's services, then with a single command, all the services from the configuration can be started.
 
 Some of the features provided by Docker Compose include:
@@ -161,7 +166,10 @@ This provides an excellent tool for development, testing and staging environment
 
 The instructions for a local setup and configuration are described [[Mukau Installation Instructions Overview]] .
 
-Hosting Built Docker Images (Private Registry)
+---
+
+## Hosting Built Docker Images (Private Registry)
+
 A private docker registry that uses the official docker registry image was installed on the server that is currently hosting the East Africa Hazards watch system here at ICPAC. The private registry enables to host the built images for the Mukau system and also helps to keep track and manage the different versions of the built images. This also helps to make quick updates by just pulling new versions of the images and re-deploying on the virtual machines.
 
 The registry was secured and is running behind a Nginx proxy configured with the ICPAC SSL certificate. Authentication was also setup. To access the images in the registry, you need a username and a password. The registry is accessible at https://eahazardswatch.icpac.net/v2/
