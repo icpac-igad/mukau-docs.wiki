@@ -1,11 +1,12 @@
 Mukau CMS connects to it's database using the following environment variables which correspond to the respective keys within Django’s DATABASES settings dictionary:
 
+```sh
 DATABASE_ENGINE
 DATABASE_NAME
 DATABASE_PASSWORD
 DATABASE_HOST
-Note that for MySQL, this must be 127.0.0.1 rather than localhost if you need to connect using a TCP socket
 DATABASE_PORT 
+```
 
 The settings directory can be accessed at: https://github.com/icpac-igad/mukau-cms/blob/main/mukau_wagtail_cms/settings/base.py
 
