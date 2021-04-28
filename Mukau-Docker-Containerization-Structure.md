@@ -1,12 +1,13 @@
 # Docker Containerizationn Architecture
 
-To be able to manage and isolate different applications installed on its servers across different projects Mukau implements an architecture based on Docker containers. 
+To be able to manage and isolate different applications installed on its servers across different projects Mukau implements an architecture based on Docker containerization. 
 
-Docker is a software platform that uses OS-level virtualization to enable the set up and delivery of applications using containers. Containers allow to package all the parts of an application and deploy it as one entity. This enables the isolation of the containers from one another and pro- vides a consistent environment that makes the development lifecycle of applications easy and seamless.
+Below is a diagram that best illustrates this architecture.
 
----
 
 ## Containers
+
+Docker is a software platform that uses OS-level virtualization to enable the set up and delivery of applications using containers. Containers allow to package all the parts of an application and deploy it as one entity. This enables the isolation of the containers from one another and pro- vides a consistent environment that makes the development lifecycle of applications easy and seamless.
 
 There are currently 6 containers namely:
 
@@ -17,7 +18,6 @@ There are currently 6 containers namely:
 5. **mapserver** - the main GIS engine based on CentOS 7 official image for connecting to the *mukau_mapserver_db* database and rendering the layers for consumption.
 6. **nginx** - web server used as a reverse proxy based on the official NGINX Docker Image
 
-Below is a diagram that best illustrates this architecture.
 
 
 
