@@ -4,10 +4,13 @@ To be able to manage and isolate different applications installed on its servers
 
 Below is a diagram that best illustrates this architecture.
 
+![Docker Containers](images/docker_architecture.png "Docker Containers")
 
 ## Containers
 
 Docker is a software platform that uses OS-level virtualization to enable the set up and delivery of applications using containers. Containers allow to package all the parts of an application and deploy it as one entity. This enables the isolation of the containers from one another and pro- vides a consistent environment that makes the development lifecycle of applications easy and seamless.
+
+![Docker Containers](images/docker_containers.png "Docker Containers")
 
 There are currently 6 containers namely:
 
