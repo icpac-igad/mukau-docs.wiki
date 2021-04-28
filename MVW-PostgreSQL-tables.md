@@ -1,8 +1,6 @@
 ## MVW PostgreSQL tables
 
-The MapViewer is a special web page of the Mukau website and hence makes use of all the PostgreSQL tables seen for the Content Management System (CMS), i.e. webheaders, webfooters, webpages, webhits, dns_ip, employees, persons, languages, webpage_translations, webcomments. 
-
-In addition, the following tables are necessary to make the MapViewer work and to display geographical data in it.
+The following tables are necessary to make the MapViewer work and to display geographical data in it.
 
 
 _Spatial tables containing geographical background_
