@@ -1,4 +1,4 @@
-# Docker Containerizationn Architecture
+# Docker Containerization Architecture
 
 To be able to manage and isolate different applications installed on its servers across different projects Mukau implements an architecture based on Docker containerization. 
 
