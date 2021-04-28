@@ -21,7 +21,6 @@
     - [[MVW gisconfig.php]]
     - [[MVW MapServer mapfiles]]
     - [[MVW mapConfig.js]]
-    - [[MVW IDENTIFY_QUERIES table]]
     - [[MVW How to add a new file-based layer]]
     - [[MVW How to add a new PostGIS layer]] 
 - [[Contributing to Mukau]]
