@@ -3,6 +3,7 @@ Mukau CMS connects to it's database using the following environment variables wh
 ```sh
 DATABASE_ENGINE
 DATABASE_NAME
+DATABASE_USER
 DATABASE_PASSWORD
 DATABASE_HOST
 DATABASE_PORT 
