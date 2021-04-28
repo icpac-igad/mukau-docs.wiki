@@ -6,14 +6,14 @@ Docker is a software platform that uses OS-level virtualization to enable the se
 
 ## Containers
 
-There are currently 7 containers namely:
+There are currently 6 containers namely:
 
-1. mukau_cms_web - for the wagtail-based cms web application using python:3.8.1-slim-buster, an official Python runtime based on Debian 10 "buster" as a parent image.
-2. mukau_cms_db - postgresql database based on the official PostGIS image for storing cms users,roles,grups,page content, etc. connects with *mukau_cms_web*.
-3. redis - in-memory data structure store, used as a database, cache, and message broker.
-4. mukau_mapserver_db - postgreSQL/postgis database based on the official PostGIS imagefor storing and managing vector and raster data of the Map Viewer and Side-by-Side Maps and other analytical components.
-5. mapserver - the main GIS engine based on CentOS 7 official image for connecting to the *mukau_mapserver_db* database and rendering the layers for consumption.
-6. nginx - web server used as a reverse proxy based on the official NGINX Docker Image
+1. **mukau_cms_web** - for the wagtail-based cms web application using python:3.8.1-slim-buster, an official Python runtime based on Debian 10 "buster" as a parent image.
+2. **mukau_cms_db** - postgresql database based on the official PostGIS image for storing cms users,roles,grups,page content, etc. connects with *mukau_cms_web*.
+3. **redis** - in-memory data structure store, used as a database, cache, and message broker.
+4. **mukau_mapserver_db** - postgreSQL/postgis database based on the official PostGIS imagefor storing and managing vector and raster data of the Map Viewer and Side-by-Side Maps and other analytical components.
+5. **mapserver** - the main GIS engine based on CentOS 7 official image for connecting to the *mukau_mapserver_db* database and rendering the layers for consumption.
+6. **nginx** - web server used as a reverse proxy based on the official NGINX Docker Image
 
 Below is a diagram that best illustrates this architecture.
 
