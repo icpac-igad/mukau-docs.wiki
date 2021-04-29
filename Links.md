@@ -1,5 +1,3 @@
-# Links
-
 ## Source Code
 
 - [Mukau](https://github.com/icpac-igad/mukau) - This is the entrypoint of all Mukau components and set’s up dockerized containers that run them e.g CMS, CMS PostgreSQL database, nginx and redis. ​
