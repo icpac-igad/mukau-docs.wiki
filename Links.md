@@ -18,3 +18,4 @@
 - http://geoportal.icpac.net/appsportal/ ICPAC Geoportals
 - http://edo.jrc.ec.europa.eu/edov2/php/index.php?id=1041 - EDO European Drought Observatory
 - http://edo.jrc.ec.europa.eu/gdo/php/index.php?id=2001 - GDO Global Drought Observatory
+- https://eahazardswatch.icpac.net - East Africa Hazards Watch
