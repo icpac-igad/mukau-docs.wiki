@@ -6,7 +6,7 @@ The first port of call for an editor is the login page for the administrator int
 Access this by adding /admin onto the end of your root URL (e.g. www.example.com/admin).
 Enter your username and password and click Sign in.
 
-![Login](images/login.png "Login")
+![Login](images/login_page.png "Login")
 
 ## Finding your way around
 
