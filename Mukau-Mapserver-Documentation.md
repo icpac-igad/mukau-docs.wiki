@@ -1,5 +1,5 @@
 <p align="center">
-<img src="images/mapserver.png" alt="Mukau System Architecture" width="400"/>
+<img src="images/mapserver.png" alt="Mukau System Architecture" width="600"/>
 </p>
 
 This section gives an indepth and more elaborate documentation of the Mukau Mapserver including:
