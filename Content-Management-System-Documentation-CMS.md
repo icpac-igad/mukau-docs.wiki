@@ -6,5 +6,7 @@ This section gives an indepth and more elaborate documentation of the Mukau Cont
 
 - [[CMS Directory structure]]
 - [[CMS Content organization]]
-- [[CMS Mechanism to display or edit a Mukau webpage]]
+- [[CMS Mechanism to display a Mukau webpage]]
+- [[CMS Mechanism to edit a Mukau webpage]]
+- [[CMS Administrator Tasks]]
 - [[CMS Database connection]]

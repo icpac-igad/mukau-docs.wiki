@@ -13,6 +13,7 @@
     - [[CMS Content organization]]
     - [[CMS Mechanism to display a Mukau webpage]]
     - [[CMS Mechanism to edit a Mukau webpage]]
+    - [[CMS Administrator Tasks]]
     - [[CMS Database connection]]
 - [[MapViewer MVW]]
     - [[MVW Directory structure]]
