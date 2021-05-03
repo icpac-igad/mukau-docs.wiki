@@ -1,4 +1,6 @@
-![Mukau System Architecture](images/mapserver.png "Mukau System Architecture")
+<p align="center">
+<img src="images/mapserver.png" alt="Mukau System Architecture" width="400"/>
+</p>
 
 This section gives an indepth and more elaborate documentation of the Mukau Mapserver including:
 - [[MVW PostgreSQL tables]]

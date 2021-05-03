@@ -1,4 +1,4 @@
-This section of the guide documents how to perform common tasks as an administrator of a Mukau's CMS Site
+This section of the guide documents how to perform common tasks as an administrator of Mukau's CMS Site
 
 ## Managing users and roles
 
@@ -29,7 +29,6 @@ Click the ‘Roles’ tab to edit the level of access your users have. By defaul
 | Editor        | Yes                | No              | No              |
 | Moderator     | Yes                | Yes             | No              | 
 | Administrator | Yes                | Yes             | Yes             | 
-|               |                    |                 |                 |
 
 ---
 
