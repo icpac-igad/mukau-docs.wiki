@@ -6,15 +6,17 @@ As an administrator, a common task will be adding, modifying or removing user pr
 
 This is done via the ‘Users’ interface, which can be found in the Settings menu, accessible via the left-hand menu bar.
 
-<!-- ![Users page](images/users.png "Users page") -->
+<p align="center">
 <img src="images/users.png" alt="Users page" width="400"/>
-
+</p>
 
 In this interface you can see all of your users, their usernames, their ‘level’ of access (otherwise known as their ‘role’), and their status, either active or inactive.
 
 You can sort this listing either via Name or Username.
 
-![Users List](images/users_list.png "Users List")
+<p align="center">
+<img src="images/users_list.png" alt="Users page" width="600"/>
+</p>
 
 Clicking on a user’s name will open their profile details. From here you can then edit that users details.
 

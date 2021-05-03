@@ -49,7 +49,9 @@ The stats at the top of the page describe the total amount of content on the CMS
 
 ### The Explorer menu
 
-![Menu](images/menu.png "Menu")
+<p align="center">
+<img src="images/menu.png" alt="Menu" width="600"/>
+</p>
 
 - Click the Pages button in the sidebar to open the explorer. This allows you to navigate through the sections of the site.
 - Clicking the name of a page will take you to the Explorer page for that section.
@@ -74,20 +76,24 @@ The Explorer page allows you to view a page’s children and perform actions on 
 - The name of the section you are looking at is displayed below the breadcrumb (the row of page names beginning with the home icon). Each section is also itself a page (in this case the homepage). Clicking the title of the section takes you to the Edit screen for the section page.
 - As the heading suggests, below are the child pages of the section. Clicking the titles of each child page will take you to its Edit screen.
 
-![Child Page](images/child.png "Child Page")
-
+<p align="center">
+<img src="images/child.png" alt="Child Page" width="400"/>
+</p>
 Clicking the arrows will display a further level of child pages.
 
 As you drill down through the site the breadcrumb (the row of pages beginning with the home icon) will display the path you have taken. Clicking on the page titles in the breadcrumb will take you to the Explorer screen for that page.
 
-![Child Page](images/child_explorer.png "Child Page")
+<p align="center">
+<img src="images/child_explorer.png" alt="Child Page" width="600"/>
+</p>
 
 To add further child pages press the Add child page button below the parent page title. You can view the parent page on the live site by pressing the View live button. The Move button will take you to the Move page screen where you can reposition the page and all its child pages in the site structure.
 
 Similar buttons are available for each child page. These are made visible on hover.
 
-![Sort Page](images/sort_page.png "Sort Page")
-
+<p align="center">
+<img src="images/sort_page.png" alt="Sort Page" width="400"/>
+</p>
 - Clicking the “Sort” control in the header row will enable the reordering handles. This allows you to reorder the way that content displays in the main menu of your website.
 - Reorder by dragging the pages by the handles on the far left (the icon made up of 6 dots).
 - Your new order will be automatically saved each time you drag and drop an item.
