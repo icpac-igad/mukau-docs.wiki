@@ -127,3 +127,4 @@ ReactDom.render(<AppContainer />, appEl);
 All components utilized by the application are created within the *components* directory.
 
 The *App.js* is the entrypoint to the application and wraps the map components together.
+
