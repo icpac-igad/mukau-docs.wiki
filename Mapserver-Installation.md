@@ -13,8 +13,10 @@ In order to install Mukau Mapserver, the following softwares need to be installe
 
 Mukau requires docker in order to function. Follow these instructions to [install docker on Windows](https://docs.docker.com/docker-for-windows/install/), and these instructions to [install docker on Mac OS](https://docs.docker.com/docker-for-mac/install/). If you are running Linux, follow the [instructions on this page](https://docs.docker.com/engine/install/) that are appropriate for the Linux distribution you are using.
 
-## Table of Contents
+# Mukau Mapserver
 
+## Table of Contents
+- [Introduction](#introduction)
 - [Installation in Development](#installation-in-development)
   * [1. Clone the Repository](#1-clone-the-repository)
   * [2. Create .env file](#2-create-env-file)
@@ -35,6 +37,15 @@ Mukau requires docker in order to function. Follow these instructions to [instal
   * [Backup postgres database](#backup-postgres-database)
   * [Restore database backups](#restore-database-backups)
   * [Access Docker Containers](#access-docker-containers)
+  
+## Introduction
+
+Mukau Mapserver Repository builds an image of PostgreSQL/PostGIS and Mapserver. 
+The Mukau system uses Mapserver as the main GIS engine for connecting to the database and rendering the layers for consumption by the frontend webmap in WMS standards.
+The OSGEO Mapserver instance connects to database and process the layers for visualization by use of mapfiles. 
+
+This componets brings in the ability to separate Mapserver to its own docker container, since it can live independently from the [Mukau wagtail CMS](https://github.com/icpac-igad/mukau-cms). 
+The MapViewer will need to be configured to point to the new dockerized Mapserver instance.
 
 ## Installation
 
@@ -98,13 +109,13 @@ chmod +x /database/initdb/01.init.sh
 To build the docker image, run:
 
 ```sh
-sudo docker-compose -f docker-compose-dev.yml build
+sudo docker-compose build
 ```
 
 ### 6. Start Docker Compose (in the background)
 
 ```sh
-sudo docker-compose  -f docker-compose-dev.yml up -d
+sudo docker-compose up -d
 ```
 
 The application should now be available at http:127.0.0.1:<MAPSERVER_PORT> . The <MAPSERVER_PORT> config is specified in the .env file.
@@ -128,7 +139,7 @@ MAPSERVER_IMAGE_URI=localhost:5000/mukau-mapserver:1.0
 To build the docker image, run:
 
 ```sh
-sudo docker-compose -f docker-compose-dev.yml build
+sudo docker-compose build
 ```
 
 ### 3. Push New Image to private registry
