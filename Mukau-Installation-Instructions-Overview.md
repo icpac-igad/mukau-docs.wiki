@@ -21,6 +21,8 @@ Mukau requires docker in order to function. Follow these instructions to [instal
     + [5. Executable file](#5-executable-file)
     + [6. Build Docker Images](#6-build-docker-images)
     + [7. Start Docker Compose (in the background)](#7-start-docker-compose-in-the-background)
+    + [8. Migrate CMS Models (Database Tables)](#8-migrate-cms-models-database-tables)
+    + [9. Populate CMS Database with fixtures](#9-populate-cms-database-with-fixtures)
   * [OPTION B. Pull built images from a private registry (Developer friendly)](#option-b-pull-built-images-from-a-private-registry-developer-friendly)
     + [1. Clone repo](#1-clone-repo-1)
     + [2. Create a .env file](#2-create-a-env-file-1)
@@ -154,7 +156,9 @@ chmod +x mukau-mapserver/database/initdb/01.init.sh
 ### 6. Build Docker Images
 To build docker images for both mapserver and cms, execute:
 
-``` sudo docker-compose -f docker-compose-dev.yml build```
+```sh
+sudo docker-compose -f docker-compose-dev.yml build
+```
 
 ### 7. Start Docker Compose (in the background)
 
@@ -174,6 +178,18 @@ To view the status of the web app, run:
 
 ```
 sudo docker logs mukau_cms_web -f
+```
+
+### 8. Migrate CMS Models (Database Tables)
+
+```sh
+sudo docker-compose exec mukau_cms_web web python manage.py migrate
+```
+
+### 9. Populate CMS Database with fixtures
+
+```sh
+sudo docker-compose exec mukau_cms_web python manage.py loaddata datadump.json
 ```
 
 The CMS should now be running at http:<ip_address>:<CMS_PORT>
