@@ -12,12 +12,15 @@ Mukau requires docker in order to function. Follow these instructions to [instal
 
 ## Table of Contents
 
+- [Introduction](#introduction)
 - [Installation](#installation)
   * [1. Clone the Repository](#1-clone-the-repository)
   * [2. Create .env file](#2-create-env-file)
   * [3. Create a .env.prod.db file](#3-create-a-envproddb-file)
   * [4. Build Docker Image](#4-build-docker-image)
   * [5. Start Docker Compose (in the background)](#5-start-docker-compose--in-the-background-)
+  * [6. Migrate CMS Models (Database Tables)](#6-migrate-cms-models-database-tables)
+  * [7. Populate CMS Database with fixtures](#7-populate-cms-database-with-fixtures)
 - [Deploy Latest Development (Local) updates to Staging/Production](#deploy-latest-development--local--updates-to-staging-production)
   * [1. Update .env](#1-update-env)
   * [2. Build Docker Image](#2-build-docker-image)
@@ -32,6 +35,12 @@ Mukau requires docker in order to function. Follow these instructions to [instal
   * [Restore database backups](#restore-database-backups)
   * [Access Docker Containers](#access-docker-containers)
   
+## Introduction
+
+The Mukau CMS hosts the Mukau East Africa drought observatory pages. Mukau Drought Observatory is a near-real time system that uses Earth Observation and Weather information to monitor drought conditions in the East Africa region. The Mukau pages contain drought-relevant information such as maps of indicators derived from different data sources (e.g., precipitation measurements, satellite measurements, modelled soil moisture content). Different tools, like Graphs and Compare Layers, allow for displaying and analysing the information and drought reports give an overview of the situation in case of imminent droughts.
+
+THe system is a service developed as part of the Intra-ACP Climate Services Project in collaboration with the Drought Unit at the Joint Research Centre of the European Commision. THe system is an adaptation of the European Drought Observatory (EDO) adapted to the conditions in the East Africa region.
+
 ## Installation
 
 ### 1. Clone the Repository
@@ -96,13 +105,25 @@ sudo docker-compose build
 sudo docker-compose up -d
 ```
 
-The application should now be available at http:127.0.0.1:<CMS_PORT> . The <CMS_PORT> config is specified in the .env file.
+### 6. Migrate CMS Models (Database Tables)
 
-The CMS Admin interface can be accessed at http:127.0.0.1:<CMS_PORT>/admin. Default credentials are:
+```sh
+sudo docker-compose exec mukau_cms_web web python manage.py migrate
+```
+
+### 7. Populate CMS Database with fixtures
+
+```sh
+sudo docker-compose exec mukau_cms_web python manage.py loaddata datadump.json
+```
+
+The application should now be running at http:<ip_address>:<CMS_PORT>
+
+The CMS Admin interface can be accessed at http:<ip_address>:<CMS_PORT>/admin. Default credentials are:
 
 **Username**: admin
 
-**Password**: admin1234
+**Password**: mukau@cms
 
 ---
 
