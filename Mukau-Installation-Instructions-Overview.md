@@ -8,6 +8,8 @@ In order to install Mukau, the following softwares need to be installed first:
 
 Mukau requires docker in order to function. Follow these instructions to [install docker on Windows](https://docs.docker.com/docker-for-windows/install/), and these instructions to [install docker on Mac OS](https://docs.docker.com/docker-for-mac/install/). If you are running Linux, follow the [instructions on this page](https://docs.docker.com/engine/install/) that are appropriate for the Linux distribution you are using.
 
+# Mukau Deployment with Docker Compose
+
 ## Table of Contents
 
 - [Installation](#installation)
@@ -92,8 +94,6 @@ cp .env.sample .env
 | CMS_PORT   |     port mukua mapserver will be running on    |
 | WEB_IMAGE_URI   |     The web production image to use. This should be the URI to the image on a local or remote private registry, with the version tag e.g localhost:5000/mukau-cms:1.0   |
 | MAPSERVER_IMAGE_URI   |     The mapserver production image to use. This should be the URI to the image on a local or remote private registry, with the version tag e.g localhost:5000/mukau-mapserver:1.0   |
-| RECAPTCHA_PUBLIC_KEY | |
-| RECAPTCHA_PRIVATE_KEY | |
 
 You can view the available tags for `mukau-cms` image at [https://eahazardswatch.icpac.net/v2/cms/tags/list](https://eahazardswatch.icpac.net/v2/mukau-cms/tags/list). This requires authentication.
 
@@ -182,7 +182,7 @@ The CMS Admin interface can be accessed at http:<ip_address>:<CMS_PORT>/admin. D
 
 **Username**: admin
 
-**Password**: admin1234
+**Password**: mukau@cms
 
 
 The Mapserver should now be running at `http:<ip_address>:<MAPSERVER_PORT>`
@@ -233,8 +233,6 @@ cp .env.sample .env
 | CMS_PORT   |     port mukua mapserver will be running on    |
 | WEB_IMAGE_URI   |     The web production image to use. This should be the URI to the image on a local or remote private registry, with the version tag e.g localhost:5000/mukau-cms:1.0   |
 | MAPSERVER_IMAGE_URI   |     The mapserver production image to use. This should be the URI to the image on a local or remote private registry, with the version tag e.g localhost:5000/mukau-mapserver:1.0   |
-| RECAPTCHA_PUBLIC_KEY | |
-| RECAPTCHA_PRIVATE_KEY | |
 
 You can view the available tags for `mukau-cms` image at [https://eahazardswatch.icpac.net/v2/cms/tags/list](https://eahazardswatch.icpac.net/v2/mukau-cms/tags/list). This requires authentication.
 
@@ -350,7 +348,7 @@ The CMS Admin interface can be accessed at http:<ip_address>:<CMS_PORT>/admin. D
 
 **Username**: admin
 
-**Password**: admin1234
+**Password**: mukau@cms
 
 The Mapserver should now be running at `http:<ip_address>:<MAPSERVER_PORT>`
 
